@@ -1,2 +1,2 @@
-# mana-pygame-lietotne
+# Mana pygame lietotne!
 ## Sākums manam projektam!
